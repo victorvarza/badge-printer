@@ -1,0 +1,460 @@
+#,Name,Email,first name,Ticket type,label,Price,Voucher used,Full name,Job title,Company,Bought at,Enter event,Enter date,Scanned by,,
+207,Alex Dejanu,dejanualexandru@gmail.com,Alex,standard_individual,staff,0,ORG26,Alex Dejanu,l,0,,SRE,Alchemy,,2026-04-13 20:27:21,No
+226,Alex-Andrei Cioc,alexandreicioc@gmail.com,Alex-Andrei,standard_individual,staff,0,ORG26,Alex-Andrei Cioc,l,0,,Field Engineer,Unikraft,,2026-04-17 09:00:07,No
+457,Andreas Grabner,unknown@unknown.com,Andreas,,staff,,,Andreas Grabner,,,,,,,,
+191,Andreea Chebac,chebac.andreea@gmail.com,Andreea,standard_individual,staff,0,ORG26,Andreea Chebac,l,0,,Organizer,Cloud Native Days Romania,,2026-04-08 07:56:39,No
+182,Andrei Pietricică ,andreipietricica1@gmail.com,Andrei,standard_individual,staff,0,ORG26,Andrei Pietricică ,l,0,,Software Engineer ,ING,,2026-04-07 06:57:35,No
+204,Betty Halasz,bettyhalasz@yahoo.com,Betty,standard_individual,staff,0,ORG26,Betty Halasz,l,0,,Marketing Specialist,Studio 618 & Co,,2026-04-13 19:21:26,No
+243,Bogdan Lucaciu,bogdan@lucaciu.info,Bogdan,standard_individual,staff,0,ORG26,Bogdan Lucaciu,l,0,,Problem Solver,lucaciu.info,,2026-04-23 08:43:18,No
+398,Buddhika Kandamulla,buddhika.kandamulla@gmail.com,Buddhika,late_individual,staff,0,ORG26,Buddhika Kandamulla,l,0,,SRE ,Volunteer,,2026-05-13 11:14:01,No
+181,Catalin Jora,catalin.jora@fika.works,Catalin,standard_individual,staff,0,ORG26,Catalin Jora,l,0,,Cloud Engineer,FikaWorks,,2026-04-06 21:56:52,No
+80,Diana Todea ,diane.todea@gmail.com,Diana,standard_individual,staff,0,ORG26,Diana Todea ,l,0,,DevEx Engineer ,VictoriaMetrics ,,2026-03-19 14:55:45,No
+326,Doriana ,dorys.simandan@gmail.com,Doriana,late_individual,staff,0,ORG26,Doriana ,l,0,,Marketing,618&co,,2026-05-05 07:42:17,No
+183,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,standard_individual,staff,0,ORG26,Elif Samedin,l,0,,Senior Platform Engineer,AirDNA,,2026-04-07 11:08:06,No
+179,George Alexandru Tudurean,tudureanalex@yahoo.com,George,standard_individual,staff,0,ORG26,George-Alexandru Tudurean,l,0,,Network Production Engineer,Meta,,2026-04-06 16:53:51,No
+205,Ion Meitoiu ,ion.meitoiu@gmail.com,Ion,standard_individual,staff,0,ORG26,Ion Meitoiu,l,0,,Organizer,Adobe,,2026-04-13 19:27:48,No
+85,Iulian Taiatu,iuliantaiatu@cloudnativeromania.org,Iulian,standard_individual,staff,0,SPEAKER26,Iulian Taiatu,l,0,,Software Engineer,Adobe,,2026-03-20 10:11:01,No
+406,Marius Matei,mateimarius100@gmail.com,Marius,late_corporate,staff,239,INGfriends,Matei Marius Alexandru,l,0,,DevOps Engineer,ING Hubs,,2026-05-13 14:23:51,No
+249,Radu Zamfir,radu.zamfir@cloudnativeromania.org,Radu,standard_individual,staff,0,ORG26,Radu Zamfir,l,0,,Software Engineer,Google,,2026-04-24 18:36:13,No
+239,Romina Druta,romina.druta@cloudnativeromania.org,Romina,standard_individual,staff,0,ORG26,Romina Druta,l,0,,Organizer,Visma ,,2026-04-22 08:16:13,No
+140,Timothy Mamo,tim@themamo.com,Timothy,standard_individual,staff,0,SPEAKER26,Timothy Mamo,l,0,,Senior Cloud Consultant ,FikaWorks,,2026-03-29 12:39:09,No
+206,Victor Varza,victor.varza@gmail.com,Victor,standard_individual,staff,0,ORG26,Victor Varza,l,0,,Organizer,Cloud Native Days,,2026-04-13 19:43:18,No
+129,Vlad Barbu,vlad.barbu@cloudnativeromania.org,Vlad,standard_individual,staff,0,ORG26,Vlad Barbu,l,0,,DevOps,-,,2026-03-27 09:10:49,No
+242,Vlad Fratila,vlad.fratila@gmail.com,Vlad,standard_individual,staff,0,ORG26,Vlad Fratila,l,0,,Cloud Engineer,Cresta,,2026-04-23 07:25:50,No
+180,Vlad Mocanu,vtmocanu@gmail.com,Vlad,standard_individual,staff,0,ORGFRIEND26,Vlad Mocanu,l,0,,Platform Engineer,METAMINDS,,2026-04-06 17:02:05,No
+178,Wouter Ligtenberg,wouter@onzichtbaar.net,Wouter,standard_individual,staff,0,ORG26,wouter ligtenberg,l,0,,IT area lead,ING,,2026-04-06 16:33:54,No
+195,Adelina,adelina.stanciu@yahoo.com,Adelina,standard_individual,speaker,0,SPEAKER26,Adelina Stanciu,l,0,,Senior Engineering Manager,Finastra,,2026-04-09 10:18:47,No
+92,Adrian Birzu,alexandru.birzu@oracle.com,Adrian,standard_individual,speaker,0,SPEAKER26,Adrian Birzu,l,0,,Observability Black Belt,Oracle Romania,,2026-03-20 14:22:47,No
+103,Adrian Vladu,avladu@cloudbasesolutions.com,Adrian,standard_individual,speaker,0,SPEAKER26,Adrian Vladu,l,0,,Senior Cloud Engineer,Cloudbase Solutions,,2026-03-24 17:14:44,No
+257,Adriana Villela,indycomp0t1@gmail.com,Adriana,standard_individual,speaker,0,SPEAKER26,Adriana Villela,l,0,,Principal Developer Advocate ,Dynatrace,,2026-04-27 19:51:54,No
+141,Adriana Villela,indycomp0t1@gmail.com,Adriana,standard_individual,speaker,0,SPEAKER26,Adriana Villela,l,0,,Principal Developer Advocate ,Dynatrace,,2026-03-29 21:28:09,No
+361,Alessandro Pilotti,ap@pilotti.it,Alessandro,late_corporate,speaker,0,SPEAKER26,Alessandro Pilotti,l,0,,CEO,Cloudbase Solutions,,2026-05-10 21:22:47,No
+48,Alex Cozma,crocooo@gmail.com,Alex,early_individual,speaker,0,SPEAKER26,Alex Cozma,l,0,,Principal Engineer,Lenovo,,2026-03-11 20:41:51,No
+449,Alexandru Darie,elif.samedin@cloudnativeromania.org,Alexandru,late_individual,speaker,0,SPEAKER26,Alexandru Darie,l,0,,Cloud Domain Architect,METAMINDS,,2026-05-16 09:18:26,No
+363,Alexandru Petcu,alexandru.petcu@metaminds.com,Alexandru,late_individual,speaker,0,SPEAKER26,Alexandru Petcu,l,0,,Platform Engineering Team Lead,Metaminds,,2026-05-11 07:09:52,No
+359,Aliaksandr Valialkin,events+aliaksandr@victoriametrics.com,Aliaksandr,late_corporate,speaker,0,SPEAKER26,Aliaksandr Valialkin,l,0,,Co Founder and CTO,Victoria Metrics,,2026-05-08 12:28:00,No
+259,Aliaksandr Valialkin,events+aliaksandr@victoriametrics.com,Aliaksandr,standard_individual,speaker,0,SPEAKER26,Aliaksandr Valialkin,l,0,,CEO & CTO,VictoriaMetrics,,2026-04-27 20:43:29,No
+84,Andra Somesan,andramariaglavan@gmail.com,Andra,standard_individual,speaker,0,SPEAKER26,Andra Somesan,l,0,,Sr. Solutions Architect,AWS,,2026-03-20 09:53:12,No
+94,Andrei Mihai,user.andrei@yahoo.com,Andrei,standard_individual,speaker,0,SPEAKER26,Andrei Mihai,l,0,,Machine Learning Services Engineer,Adobe,,2026-03-23 08:36:07,No
+91,Andrei Petrescu,andrei.petrescu@cloudhero.io,Andrei,standard_individual,speaker,0,SPEAKER26,Andrei Petrescu,l,0,,CTO,CloudHero,,2026-03-20 13:53:15,No
+266,Andrei Raiu,raiu.andrei@protonmail.com,Andrei,standard_individual,speaker,0,SPEAKER26,Alexander Caldararu,l,0,,DevOps Manager,Amdocs,,2026-04-28 09:14:31,No
+167,Andrei Rucsandoiu,blu3kid02@gmail.com,Andrei,standard_individual,speaker,0,SPEAKER26,Andrei Rucsandoiu,l,0,,DevOps Engineer,VOIS (Vodafone),,2026-04-06 08:58:52,No
+176,Awar Abdulkarim ,Awar0201@gmail.com,Awar,standard_individual,speaker,0,SPEAKER26,Awar Abdulkarim ,l,0,,Senior Engineer ,Sopra Steria ,,2026-04-06 13:40:52,No
+217,Bogdan Stan,bogdan.stan1805@gmail.com,Bogdan,standard_individual,speaker,0,SPEAKER26,Bogdan Stan,l,0,,Software Engineer,Ing Hubs Romania,,2026-04-15 08:35:29,No
+127,Bogdan Stancu,bstancu@adobe.com,Bogdan,standard_individual,speaker,0,SPEAKER26,Bogdan Stancu,l,0,,Software Engineer,Adobe,,2026-03-26 20:14:17,No
+372,Carlos Mestre del Pino,mestredelpino@gmail.com,Carlos,late_individual,speaker,0,SPEAKER26,Carlos Mestre del Pino,l,0,,Cloud Solution Architect,Microsoft,,2026-05-11 13:40:06,No
+350,Christian Melendez,christianhxc@gmail.com,Christian,late_corporate,speaker,0,SPEAKER26,Christian Melendez,l,0,,Principal Solutions Architect,AWS,,2026-05-07 15:35:16,No
+86,Claudiu-Cristian Sonel,sonel.claudiu@gmail.com,Claudiu-Cristian,standard_individual,speaker,0,SPEAKER26,Claudiu-Cristian Sonel,l,0,,Senior DevOps Consultant,ENDAVA,,2026-03-20 10:37:30,No
+196,Cristina Bocan,cristina.bocan44@gmail.com,Cristina,standard_individual,speaker,0,SPEAKER26,Cristina Bocan,l,0,,Data Engineer,Endava,,2026-04-09 14:31:39,No
+142,david@teknews.cloud,david@teknews.cloud,david@teknews.cloud,standard_individual,speaker,0,SPEAKER26,David Frappart,l,0,,cloud Architect,cellenza,,2026-03-29 21:37:05,No
+420,Dorian Hodorogea,dorianh@google.com,Dorian,late_individual,speaker,0,SPEAKER26,Dorian Hodorogea,l,0,,Customer Engineer for Data and AI,Google Cloud,,2026-05-15 10:26:16,No
+102,Federico Fregosi,federicofregosi.582ir@simplelogin.com,Federico,standard_individual,speaker,0,SPEAKER26,Federico Fregosi,l,0,,Staff Engineer - SRE,Wise,,2026-03-24 16:57:09,No
+214,Fedir Navruzov,fred.navruzov@victoriametrics.com,Fedir,standard_individual,speaker,0,SPEAKER26,Fedir Navruzov,l,0,,Anomaly Detection Lead,VictoriaMetrics,,2026-04-14 18:59:43,No
+300,Gabriela R,oanagabriela.radu@gmail.com,Gabriela,standard_individual,speaker,0,SPEAKER26,Gabriela R,l,0,,Cloud Architect,CySecrets,,2026-05-01 09:42:38,No
+107,Ilie-Alex Petrica,iliealex54@yahoo.com,Ilie-Alex,standard_individual,speaker,0,SPEAKER26,Petrica Ilie-Alex,l,0,,Software Engineer ,Adobe,,2026-03-25 13:23:03,No
+393,Irina Verlan,irina.verlan@yahoo.com,Irina,late_individual,speaker,0,SPEAKER26,Irina Verlan,l,0,,AI Ethics advocate,N/A,,2026-05-13 06:48:35,No
+422,Iurii Kogan,ikogan@google.com,Iurii,late_individual,speaker,0,SPEAKER26,Iurii Kogan,l,0,,"Customer Engineer, Startups",Google Cloud,,2026-05-15 10:40:44,No
+201,Jose Gomez-Selles,jldgso@gmail.com,Jose,standard_individual,speaker,0,SPEAKER26,Jose Gomez-Selles,l,0,,Product Lead,VictoriaMetrics,,2026-04-12 11:22:29,No
+260,Joseph Sandoval,joseph.r.sandoval@gmail.com,Joseph,standard_individual,speaker,0,SPEAKER26,Joseph Sandoval ,l,0,,Principal Product Manager,Adobe Inc ,,2026-04-27 22:00:43,No
+83,Kasper Borg Nissen,kaspernissen@gmail.com,Kasper,standard_individual,speaker,0,SPEAKER26,Kasper Borg Nissen,l,0,,Director of Product Marketing & Developer Relations,Dash0,,2026-03-20 09:41:03,No
+218,Loghiade Florin,florin@florinloghiade.ro,Loghiade,standard_individual,speaker,0,SPEAKER26,Florin Loghiade,l,0,,Principal Site Reliability Engineer,UiPath,,2026-04-15 11:06:38,No
+146,Madalin Neag,mneag@contractor.linuxfoundation.org,Madalin,standard_individual,speaker,0,SPEAKER26,Madalin Neag,l,0,,EU Policy Advisor,The Linux Foundation,,2026-03-31 19:59:27,No
+82,Manfred Bjørlin,manfred.bjorlin@gmail.com,Manfred,standard_individual,speaker,0,SPEAKER26,Manfred Bjørlin,l,0,,Cloud native enterprise architect,Sopra Steria,,2026-03-20 09:40:37,No
+87,Marcus Noble,cloudnativedaysromania@marcusnoble.co.uk,Marcus,standard_individual,speaker,0,SPEAKER26,Marcus FT Noble,l,0,,Platform Engineer,Monzo,,2026-03-20 11:09:59,No
+90,Maria Oprea,mariagoprea@gmail.com,Maria,standard_individual,speaker,0,SPEAKER26,Maria Oprea,l,0,,Account Cloud Engineer,Oracle,,2026-03-20 13:10:11,No
+271,Mario Constantin,mario_constantin1234@outlook.com,Mario,standard_individual,speaker,0,SPEAKER26,Mario Constantin,l,0,,Cloud Engineer,VOIS,,2026-04-29 12:41:22,No
+364,Marius Iordache,marius.iordache@orange.com,Marius,late_corporate,speaker,0,SPEAKER26,Marius Iordache,l,0,,Telco Cloud and Platforms,Orange Romania,,2026-05-11 09:09:41,No
+255,Márk Sági-Kazár,mark.sagikazar@gmail.com,Márk,standard_individual,speaker,0,SPEAKER26,Márk Sági-Kazár,l,0,,Cloud Native Ambassador,-,,2026-04-27 12:39:58,No
+303,Marton Szekely Schnedarek,szekelyschmarton@gmail.com,Marton,standard_individual,speaker,0,SPEAKER26,Marton Szekely Schnedarek,l,0,,DevOps Engineer,Alchemy,,2026-05-01 19:02:19,No
+302,Mihai Stanescu,mihai.stanescu97@gmail.com,Mihai,standard_individual,speaker,0,SPEAKER26,Mihai Stanescu,l,0,,DevOps Engineer,Alchemy,,2026-05-01 16:46:16,No
+262,Mihai Zaharia,mihaizaharia66@gmail.com,Mihai,standard_individual,speaker,0,SPEAKER26,Mihai Zaharia,l,0,,Cloud Developer,Orange,,2026-04-28 07:04:53,No
+199,Mircea-Pavel Anton,mircea@mirceanton.com,Mircea-Pavel,standard_individual,speaker,0,SPEAKER26,Mircea-Pavel Anton,l,0,,Machine Learning Operations Engineer,Raiffeisen Bank,,2026-04-09 16:30:01,No
+104,Mocanu-Prejma Vladimir-Georgian,vladimirgeorgian.mocanuprejma2@vodafone.com,Mocanu-Prejma,standard_individual,speaker,0,SPEAKER26,Mocanu-Prejma Vladimir-Georgian,l,0,,DevOps Engineer,VOIS,,2026-03-25 08:29:47,No
+145,Pawel Piwosz,devops@pawelpiwosz.net,Pawel,standard_individual,speaker,0,SPEAKER26,Pawel Piwosz,l,0,,Developer Advocate,UpCloud,,2026-03-31 11:31:34,No
+168,Petruca Flavius,petrucaflavius@gmail.com,Petruca,standard_individual,speaker,0,SPEAKER26,Flavius Petruca,l,0,,Software Engineer,Sera,,2026-04-06 09:04:28,No
+221,Plamen Petkov,petkov@tuta.io,Plamen,standard_individual,speaker,0,SPEAKER26,Plamen Petkov,l,0,,DevSecOps,Cognyte,,2026-04-15 18:52:26,No
+89,Radu Dobrinescu,radu.dobrinescu@gmail.com,Radu,standard_individual,speaker,0,SPEAKER26,Radu Dobrinescu,l,0,,Solutions Architect,Amazon Web Services,,2026-03-20 12:11:20,No
+108,Raluca Bica,ralucaunghianu16@gmail.com,Raluca,standard_individual,speaker,0,SPEAKER26,Bica Raluca,l,0,,SRE,Systematic,,2026-03-26 08:16:29,No
+216,Răzvan Deaconescu,razvand@gmail.com,Răzvan,standard_individual,speaker,0,SPEAKER26,Răzvan Deaconescu,l,0,,Head of Field Engineering,Unikraft,,2026-04-15 06:34:24,No
+88,Răzvan Deaconescu,razvand@gmail.com,Răzvan,standard_individual,speaker,0,SPEAKER26,Răzvan Deaconescu,l,0,,Head of Field Engineering,Unikraft,,2026-03-20 11:27:16,No
+362,Razvan MIHAI,razvan.mihai@orange.com,Razvan,late_individual,speaker,0,SPEAKER26,Razvan MIHAI,l,0,,IoT Architecture & Services Expert,Orange Romania SA,,2026-05-11 05:25:41,No
+163,Ross,rostislavgeorgev@gmail.com,Ross,standard_individual,speaker,0,SPEAKER26,Ross Georgiev,l,0,,Principal Software Engineer,Broadcom,,2026-04-03 19:13:35,No
+162,Ross,rostislavgeorgev@gmail.com,Ross,standard_individual,speaker,0,SPEAKER26,Ross Georgieva,l,0,,Principal Software Engineer,Broadcom,,2026-04-03 19:07:57,No
+105,Tiberius Hodoroaba,tiberius.hodoroaba@gmail.com,Tiberius,standard_individual,speaker,0,SPEAKER26,Tiberius Hodoroaba,l,0,,Cybsersecurity Engineer,Lenovo,,2026-03-25 11:47:41,No
+161,velmira,velmira.cacc@gmail.com,velmira,standard_individual,speaker,0,SPEAKER26,Velmira Georgieva,l,0,,AI Engineer,SAP,,2026-04-03 19:04:19,No
+173,Viktor Farcic,viktor@farcic.com,Viktor,standard_individual,speaker,0,SPEAKER26,Viktor Farcic,l,0,,DevRel,Upbound,,2026-04-06 11:01:02,No
+93,Viktor Farcic,viktor@farcic.com,Viktor,standard_individual,speaker,0,SPEAKER26,Viktor Farcic,l,0,,Devrel,Upbound,,2026-03-21 15:05:33,No
+95,Viorel Anghel,viorel.anghel@esolutions.ro,Viorel,standard_individual,speaker,0,SPEAKER26,Viorel Anghel,l,0,,Head of Cloud and Infrastructure,Esolutions Grup srl,,2026-03-23 09:03:24,No
+175,Whitney Lee,wiggitywhitney@gmail.com,Whitney,standard_individual,speaker,0,SPEAKER26,Whitney Lee,l,0,,Senior Technical Advocate,Datadog,,2026-04-06 12:56:18,No
+353,Achim Vlad,vladachim2002@gmail.com,Achim,late_individual,participant,0,2VOISFREE,Achim Vlad,l,0,,Devops Specialist,VOIS,,2026-05-08 07:59:32,No
+390,adelinvoicu,v.adelin26@gmail.com,adelinvoicu,late_individual,participant,119,,Adelin Voicu,l,0,,Software Developer,STS,,2026-05-12 15:09:32,No
+400,Adrian,moroianuadrian884@gmail.com,Adrian,late_individual,participant,0,SPKI26,Moroianu Adrian Iliuta,l,0,,DevOps ,LSEG,,2026-05-13 13:03:20,No
+453,Adrian Birzu,alexandru.birzu@oracle.com,Adrian,late_individual,participant,0,SPKI26,Gabriel Andrei,l,0,,Senior Principal Systems Engineer,Oracle,,2026-05-16 13:25:13,No
+386,Adrian Diac,diacadi@gmail.com,Adrian,late_individual,participant,119,,Adrian Diac,l,0,,Software Engineer,-,,2026-05-12 14:31:15,No
+286,Adrian Harmasel,harmaseladrian@gmail.com,Adrian,standard_individual,participant,0,ORGFRIEND26,Adrian Harmasel,l,0,,Software Engineer,Meta,,2026-04-30 09:17:22,No
+148,Adrian Punga,adrian.punga@gmail.com,Adrian,standard_individual,participant,0,ORGFRIEND26,Adrian Punga,l,0,,CTO,eJobs Group,,2026-04-01 14:48:31,No
+18,Alecsandra E.,nytemare_x@yahoo.com,Alecsandra,early_individual,participant,49,,Alecsandra Enciu,l,0,,DevOps Engineer,Aeris,,2026-02-17 11:55:18,No
+37,Aleksander,olehsander.karonski@gmail.com,Aleksander,early_individual,participant,49,,Aleksander Karoński,l,0,,DevOps Engineer,Piwik PRO,,2026-02-26 16:12:09,No
+246,Aleodor Tabarcea,aleodor@stripe.com,Aleodor,standard_corporate,participant,0,2STRIPEFREE,Aleodor Tabarcea,l,0,,Engineering Manager,Stripe,,2026-04-24 03:02:04,No
+311,Alex Neagu,Nalixandru@gmail.com,Alex,standard_individual,participant,99,HELLO26,Alex Neagu,l,0,,Cloud Engineering Director,Oracle,,2026-05-03 17:29:34,No
+417,Alex Olteanu,aolteanu@adobe.com,Alex,late_corporate,participant,0,WBADOBE26,Alex Olteanu,l,0,,ML Platform Engineer,Adobe,,2026-05-15 08:23:25,No
+312,Alex Tudor,alex.tudor.tech@gmail.com,Alex,standard_individual,participant,99,,Alexandru Tudor,l,0,,Lead DevOps Engineer,LSEG,,2026-05-03 18:47:52,No
+160,Alexandra Calagiu,alexandra.andreea683@gmail.com,Alexandra,standard_individual,participant,0,CNTM-e1dadd8c-a6d1,Alexandra Calagiu,l,0,,DevOps Engineer ,Aumovio,,2026-04-03 09:36:16,No
+39,Alexandra Frincu,frincu.alexandra@gmail.com,Alexandra,academic,participant,10,,Alexandra Frincu,l,0,,IT Infrastructure Engineer,UNIL,,2026-03-05 16:55:49,No
+304,Alexandra Mita,alexandra.mita@student.upt.ro,Alexandra,standard_individual,participant,0,RAFFLEWINNER,Mita Alexandra,l,0,,Student,UPT,,2026-05-03 08:57:57,No
+370,Alexandra Rucareanu,alexandra.rucareanu@datanets.ro,Alexandra,late_corporate,participant,0,DATAINV-134375d4,Alexandra Rucareanu,l,0,,Account Manager,Datanet Systems,,2026-05-11 12:43:09,No
+397,Alexandru Dan,alexandrudan010@gmail.com,Alexandru,late_individual,participant,119,,Alexandru Dan,l,0,,Cloud Engineer,STS,,2026-05-13 10:37:10,No
+413,Alexandru Dogaru,alexandru.dogaru0222@gmail.com,Alexandru,late_individual,participant,0,AWSCOMDAY2,Alexandru Dogaru,l,0,,Fullstack Engineer,Verified,,2026-05-14 13:05:48,No
+237,Alexandru Olteanu,alexandru.olteanu@upb.ro,Alexandru,academic,participant,10,,Alexandru Olteanu,l,0,,Associate Professor,Politehnica Bucharest,,2026-04-21 17:22:29,No
+306,Alexandru Paraschiv,paraschiv.alex89@gmail.com,Alexandru,standard_individual,participant,0,RAFFLEWINNER,Alexandru Paraschiv,l,0,,Cloud Engineer,Vodafone,,2026-05-03 10:42:53,No
+97,Alexandru Trifu,alexandru.trifu@lifeincloud.com,Alexandru,standard_corporate,participant,0,WBLIC26,Alexandru Trifu,l,0,,General Manager,LIFEINCLOUD SERVICES,,2026-03-23 16:20:26,No
+269,Alexia Cotoi,alexiacotoi22@yahoo.com,Alexia,standard_individual,participant,0,ORGFRIEND26,Alexia Cotoi,l,0,,-,-,,2026-04-29 09:09:20,No
+274,Alin Micu,micualin24@gmail.com,Alin,standard_individual,participant,0,ORGFRIEND26,Alin Micu,l,0,,Software Engineering Team Lead,OPSWAT,,2026-04-29 18:44:05,No
+307,Allex1,bircaalex@gmail.com,Allex1,standard_individual,participant,99,,Alex Birca,l,0,,Architect,Adobe,,2026-05-03 11:03:00,No
+149,Amelia Cioc,amy.cioc@yahoo.ro,Amelia,academic,participant,0,ORGFRIEND26,Amelia Cioc ,l,0,,Student ,UNSTPB,,2026-04-01 15:13:52,No
+245,AMIQ EDA ,office@amiq.com,AMIQ,standard_corporate,participant,199,,Paris Cristian-Tanase,l,0,,Engineer,AMIQ EDA SRL,,2026-04-23 14:12:19,No
+439,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Cristian Patachia-Sultanoiu,l,0,,Development & Innovation Manager,Orange Romania,,2026-05-15 17:55:02,No
+438,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Cosmin Radulescu,l,0,,IP Security & Data Center Networking Manager,Orange Romania,,2026-05-15 17:19:41,No
+437,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Nicolae Petrescu,l,0,,Service Platforms Architect,Orange Romania,,2026-05-15 17:18:24,No
+436,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Adrian Mantea,l,0,,Telco Cloud DevOps Engineer,Orange Romania,,2026-05-15 17:17:08,No
+435,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Alexandru Sava,l,0,,Telco Cloud DevOps Engineer,Orange Romania,,2026-05-15 17:15:44,No
+434,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Radu Leonard,l,0,,Telco Cloud DevOps & Platforms Team Leader,Orange Romania,,2026-05-15 16:53:37,No
+433,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Bogdan Rusti,l,0,,Head of IT Infrastructure and Operations,Orange Romania,,2026-05-15 16:52:32,No
+432,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Adrian Predescu,l,0,,Head of Network & IT Operations,Orange Romania,,2026-05-15 16:51:05,No
+431,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE, Marius Maican,l,0,,Technology Director,Orange Romania,,2026-05-15 16:49:54,No
+430,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Alexandru Coles,l,0,,Telco Cloud Expert,Orange Romania,,2026-05-15 16:48:26,No
+429,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Diana Matei,l,0,,Telco Cloud Expert,Orange Romania,,2026-05-15 16:46:49,No
+428,Ana Ciobanu,ana.ciobanu@orange.com,Ana,late_corporate,participant,0,10ORGFREE,Catalin Brezeanu,l,0,,Telco Cloud Expert,Orange Romania,,2026-05-15 16:44:12,No
+308,Ana Mihaela Vasilevschi ,anam.vasilevschi@gmail.com,Ana,standard_individual,participant,0,RAFFLEWINNER,Ana Mihaela Vasilevschi ,l,0,,AI Researcher ,ICI Bucharest ,,2026-05-03 11:49:26,No
+348,Ana Oancea,ana.oancea@vodafone.com,Ana,late_individual,participant,0,2VOISFREE,Ana Oancea,l,0,,Cloud Engineer,VOIS,,2026-05-07 11:42:37,No
+228,ANA-MARIA ANTON,anamaria.anton1311@gmail.com,ANA-MARIA,standard_individual,participant,0,SPKI26,ANA-MARIA ANTON,l,0,,-,-,,2026-04-20 14:18:54,No
+166,ana.dobre07@yahoo.com,ana.dobre07@yahoo.com,ana.dobre07@yahoo.com,standard_individual,participant,99,,Vladut Ene,l,0,,Site Reliability Engineer,NA,,2026-04-06 08:13:30,No
+165,ana.dobre07@yahoo.com,ana.dobre07@yahoo.com,ana.dobre07@yahoo.com,standard_individual,participant,99,,Ana-Margareta-Alexandra Dobre,l,0,,Site Reliability Engineer,NA,,2026-04-06 08:13:30,No
+73,Andrada Raducanu,andrada.raducanu@gmail.com,Andrada,standard_individual,participant,99,,Andrada Raducanu,l,0,,DevOps,ING Hubs Romania,,2026-03-18 09:48:43,No
+212,Andreea Alistar,andreealistar@gmail.com,Andreea,standard_individual,participant,99,,Ilinca Nechita,l,0,,DevOps,Thales,,2026-04-14 09:46:36,No
+211,Andreea Alistar,andreealistar@gmail.com,Andreea,standard_individual,participant,99,,Alan Jumeaucourt,l,0,,DevOps,Thales,,2026-04-14 09:46:36,No
+210,Andreea Alistar,andreealistar@gmail.com,Andreea,standard_individual,participant,99,,Adrian Romaniuc,l,0,,Devops,Thales,,2026-04-14 09:46:36,No
+209,Andreea Alistar,andreealistar@gmail.com,Andreea,standard_individual,participant,99,,Ionut Pruteanu,l,0,,DevOps,Thales,,2026-04-14 09:46:36,No
+157,Andreea Bonea,andreea.bonea@kruktech.ro,Andreea,standard_individual,participant,0,PM26-ec2b8a44-beda,Andreea Bonea,l,0,,IT infrastructure manager,Kruk Tech,,2026-04-02 14:12:15,No
+378,Andreea Mirică,andr.mirica@gmail.com,Andreea,late_individual,participant,0,BLKIT-5d90fafd,Andreea Mirică,l,0,,Co-founder,BalkanIT,,2026-05-12 08:47:42,No
+154,Andrei B,andreibesleaga496@gmail.com,Andrei,standard_corporate,participant,199,1April,Andrei Beșleagă ,l,0,,MLOps Engineer ,Raiffeisen Bank Romania ,,2026-04-01 19:25:28,No
+233,Andrei Bădulescu,andrei.badulescu@icloud.com,Andrei,standard_individual,participant,0,ROSE-ee2389e1,Andrei Bădulescu,l,0,,Student,UNIVERSITATEA DE STIINTA SI TECHNOLOGIE POLITEHNICA BUCURESTI,,2026-04-21 10:13:55,No
+338,Andrei Fagadau,andrei.fagadau@gmail.com,Andrei,late_individual,participant,0,BLKIT-7527aeee,Andrei Fagadau,l,0,,Co-Founder,BalkanIT,,2026-05-06 08:53:35,No
+343,Andrei Katona,katona.andrei@gmail.com,Andrei,late_individual,participant,0,RAFFLEWINNER,Andrei Katona,l,0,,Cloud Engineer,(still searching),,2026-05-06 18:34:45,No
+325,Andrei Mihai,user.andrei@yahoo.com,Andrei,late_individual,participant,119,30SPEAKERS,Cristian Ionescu,l,0,,Freeman,None,,2026-05-05 03:30:12,No
+252,Andrei Mihai,user.andrei@yahoo.com,Andrei,standard_individual,participant,0,SPKI26,Anastasia Sandu,l,0,,Machine Learning Engineer,Adobe,,2026-04-25 13:39:41,No
+251,Andrei Mihai,user.andrei@yahoo.com,Andrei,standard_individual,participant,0,SPKI26,Andreea Gherghescu,l,0,,Machine Learning Engineer,Adobe,,2026-04-25 13:37:57,No
+250,Andrei Mihai,user.andrei@yahoo.com,Andrei,standard_individual,participant,0,SPKI26,Andrei Mihai,l,0,,Machine Learning Services Engineer,Adobe,,2026-04-25 13:36:24,No
+151,Andrei Mihai Marin,andreimihai.marin@outlook.con,Andrei,standard_individual,participant,0,JOKE,Andrei Mihai Marin,l,0,,Senior Software Engineer,Endava,,2026-04-01 17:31:35,No
+324,Andrei Sorescu,andrei.sorescu@stud.etti.upb.ro,Andrei,academic,participant,10,,Andrei Sorescu,l,0,,PhD student,University Politehnica of Bucharest,,2026-05-04 21:35:11,No
+25,Andrei-Alexandru Bleortu,me@andrei-z.com,Andrei-Alexandru,academic,participant,10,,Andrei-Alexandru Bleorțu,l,0,,Student,POLITEHNICA Bucuresti,,2026-02-22 11:54:38,No
+379,Anton Andreea,anton.andreea23@yahoo.com,Anton,late_corporate,participant,0,DATAINV-d3828026,Anton Andreea Maria,l,0,,Cloud Engineer,Serviciul de Telecomunicatii Speciale,,2026-05-12 08:48:10,No
+347,Armand Dorosz,a.dorosz@f5.com,Armand,late_individual,participant,0,9DATASFREE-5e91bea1,Armand Dorosz,l,0,,Solutions Engineer,F5,,2026-05-07 10:36:37,No
+4,Artur Mkrtychian,artur.mkr@gmail.com,Artur,academic,participant,10,,Artur Mkrtychian,l,0,,,,,2026-01-19 11:29:08,No
+47,Asmarandei Alina,asmarandei.alina@gmail.com,Asmarandei,early_individual,participant,49,,Asmarandei Alina,l,0,,Sql Engineer,Generali,,2026-03-10 18:54:27,No
+385,Balan Liviu,liviu.balan@stsnet.ro,Balan,late_individual,participant,119,,Liviu Balan,l,0,,SysOps,STS,,2026-05-12 14:30:52,No
+27,Beata Szeląg,b.z.szelag@gmail.com,Beata,early_individual,participant,49,,Beata Szeląg,l,0,,DevOps Engineer,Beata Szeląg,,2026-02-23 09:58:24,No
+68,Berdeu Artiom,artiomberdeu@gmail.com,Berdeu,academic,participant,10,,Berdeu Artiom,l,0,,Devops Engineer ,Amdaris,,2026-03-13 14:50:17,No
+150,Besliu Andrei,besliu.andrei10@gmail.com,Besliu,academic,participant,0,ORGFRIEND26,Besliu Andrei-Cornel,l,0,,Embedded Developer,Thales Romania S.A.,,2026-04-01 17:24:29,No
+42,Bianca Alexandru,alexandru.bianca.cerasela@gmail.com,Bianca,early_individual,participant,0,WOMENINMARCH,Bianca Alexandru,l,0,,DevOps Engineer,Schaeffler Romania,,2026-03-09 07:02:23,No
+366,Błażej Frydlewicz,b.frydlewicz@gmail.com,Błażej,late_individual,participant,119,,Błażej Frydlewicz,l,0,,DevOps Engineer,PiwikPRO,,2026-05-11 11:57:49,No
+193,Bogdan Balalau,balalau.bogdan@hirschmann-automotive.com,Bogdan,standard_individual,participant,0,CNDHRSARDF99X,Bogdan Balalau,l,0,,DevOps Engineer,Hirschmann Automotive,,2026-04-09 05:09:23,No
+24,Bogdan Stirbat,bogdan.stirbat@gmail.com,Bogdan,early_individual,participant,49,,Bogdan Stirbat,l,0,,Software Engineer,Amazon,,2026-02-22 10:53:47,No
+318,Bogdan Zglobiu,bogdan.zglobiu@datanets.ro,Bogdan,late_corporate,participant,0,9DATASFREE-9e5ca250,Bogdan Zglobiu,l,0,,CISO,Datanet Systems,,2026-05-04 11:22:37,No
+79,Brinzan Darius Ionut,brinzandarius27@gmail.com,Brinzan,academic,participant,10,,Darius Brinzan,l,0,,Site Reliability Engineer,Adobe,,2026-03-19 13:22:36,No
+357,Bucur Gabriela,bucurgabriela105@gmail.com,Bucur,academic,participant,10,,Gabriela Bucur,l,0,,Cloud Engineer,,,2026-05-08 11:30:59,No
+331,Calin Razvan,cali@systematic.com,Calin,late_individual,participant,0,2SYSTEMFREE,Calin Razvan-Costin,l,0,,Cloud Engineer,Systematic,,2026-05-05 11:02:53,No
+284,chebac.andreea@gmail.com,chebac.andreea@gmail.com,chebac.andreea@gmail.com,standard_individual,participant,0,ORGFRIEND26,Dragos Cioata,l,0,,Data Engineer,Adore Me Tech,,2026-04-30 08:44:54,No
+283,chebac.andreea@gmail.com,chebac.andreea@gmail.com,chebac.andreea@gmail.com,standard_individual,participant,0,ORGFRIEND26,Eugeniu Patrascu,l,0,,Security Architect,Adore Me Tech,,2026-04-30 08:36:27,No
+282,chebac.andreea@gmail.com,chebac.andreea@gmail.com,chebac.andreea@gmail.com,standard_individual,participant,0,ORGFRIEND26,Ionuț-Bogdan Cristea,l,0,,Data Engineer,Adore Me Tech,,2026-04-30 08:33:40,No
+281,chebac.andreea@gmail.com,chebac.andreea@gmail.com,chebac.andreea@gmail.com,standard_individual,participant,0,ORGFRIEND26,Gabriel Croitoru,l,0,,SVP of Engineering,Adore Me Tech,,2026-04-30 08:28:27,No
+236,Chitu Dorin-Florentin,dorinchitu123@gmail.com,Chitu,standard_individual,participant,99,,Chitu Dorin-Florentin,l,0,,DevOps Engineer,Teciem,,2026-04-21 15:08:31,No
+106,Christopher Tineo,christophertineo02@gmail.com,Christopher,standard_individual,participant,0,CFPREV26,Christopher Tineo,l,0,,DevOps Engineer,Game Plan Tech,,2026-03-25 12:05:51,No
+53,Cioba Cosmin,Cosmincb@gmail.com,Cioba,early_individual,participant,49,,Cioba Cosmin ,l,0,,Engineering Manager ,Adobe,,2026-03-12 15:47:57,No
+244,CIOFLAN Radu,radu.cioflan@mta.ro,CIOFLAN,academic,participant,10,,CIOFLAN Radu Cristian,l,0,,Research Assistant,Military Technical Academy,,2026-04-23 11:55:30,No
+225,Ciprian Iacob,ciprian.iacob@rebeldot.com,Ciprian,standard_individual,participant,0,CNCJ-e1f7846c-9e0d,Ciprian Iacob,l,0,,CTO,RebelDot,,2026-04-16 13:06:38,No
+382,Ciprian Sosai,ciprian.sosai@dotware.ro,Ciprian,late_individual,participant,119,30SPEAKERS,Marius Bobocea,l,0,,Senior DevOps,Dotware,,2026-05-12 11:01:42,No
+381,Ciprian Sosai,ciprian.sosai@dotware.ro,Ciprian,late_corporate,participant,239,30SPEAKERS,Cristi Platica,l,0,,CTO,Dotware SRL,,2026-05-12 10:55:40,No
+46,Codrin H,codrin.hanachiuc@gmail.com,Codrin,early_individual,participant,49,,Codrin Hanachiuc,l,0,,SRE,N/A,,2026-03-10 13:26:04,No
+395,Corina Gogorici,corina.gogorici@stsnet.ro,Corina,late_individual,participant,119,,Corina Ana-Maria Gogorici,l,0,,DevOps Engineer,STS,,2026-05-13 07:05:04,No
+299,Cornelia Badoi,cornelia.badoi@upb.ro,Cornelia,standard_individual,participant,0,INV-52q6b-84a4b,Cornelia Bădoi,l,0,,Lecturer,NUSTPB,,2026-05-01 07:36:02,No
+229,Cosmin Andries,cosmin.andries@cloudhero.io,Cosmin,standard_individual,participant,0,7CHEROFREE,Cosmin Andries,l,0,,DevOps Engineer,CloudHero,,2026-04-20 14:29:33,No
+320,Cosmin Budrica,cbudrica@adoreme.com,Cosmin,late_individual,participant,0,WBADOREME26,Cosmin,l,0,,Cloud Platform Manager,AdoreMe SRL,,2026-05-04 13:34:31,No
+316,Cosmin Mitescu,mitescucosmin@yahoo.co.uk,Cosmin,late_individual,participant,119,,Cosmin Mitescu,l,0,,Platform Engineer,ING Hubs,,2026-05-04 07:42:09,No
+394,COSMIN Pascu,cosmin.pascu@gmail.com,COSMIN,late_individual,participant,0,5GCLOUDFREE,Cosmin Pascu,l,0,,Customer Engineer,Google,,2026-05-13 06:53:14,No
+409,Cosmin- Aurel Bogdan,c.bogdan@gardiyan.com,Cosmin-,late_corporate,participant,239,,Cosmin-Aurel Bogdan,l,0,,Sales Manager,Gardiyan System Security Technology,,2026-05-14 08:29:07,No
+144,Cosmin-Mircea Croitoriu,croitoriucosmin10@gmail.com,Cosmin-Mircea,academic,participant,10,,Cosmin-Mircea Croitoriu,l,0,,Software Development Engineer,Adobe,,2026-03-31 08:18:24,No
+45,costin stefan,costin@costinstefan.ro,costin,early_individual,participant,49,,COSTIN,l,0,,Principle Platform Engineer,CAV SOLUTIONS SRL,,2026-03-10 10:53:24,No
+43,Cotoi Daniel Gabriel,daniel.cotoi@stud.etti.upb.ro,Cotoi,academic,participant,10,,Cotoi Daniel Gabriel,l,0,,QA Automation Engineer,Teciem,,2026-03-09 08:04:15,No
+3,Craciun Mihai,mihaicraciun00@gmail.com,Craciun,early_individual,participant,49,,Mihai Craciun,l,0,,Cloud Engineer,Fortinet,,2026-01-19 10:30:37,No
+321,Craia Bogdan Valentin ,bogdanvalentin977@gmail.com,Craia,academic,participant,10,,Craia Bogdan-Valentin,l,0,,,,,2026-05-04 13:55:03,No
+360,Cristi Marinescu,cristian.marinescu@datanets.ro,Cristi,late_corporate,participant,0,9DATASFREE-1d7ddb15,Cristi Marinescu,l,0,,Presales Manager,Datanet Systems,,2026-05-10 18:20:10,No
+153,Cristian Alexandru Soare,cristian.alexandru.soare@gmail.com,Cristian,standard_individual,participant,99,1April,Cristian Alexandru Soare,l,0,,MLOps,Raiffeisen Bank,,2026-04-01 17:41:14,No
+319,Cristian Ceapa,cristian.ceapa@datanets.ro,Cristian,late_corporate,participant,0,9DATASFREE-cc730456,Cristian Ceapa,l,0,,Sales Director,Datanet Systems,,2026-05-04 12:32:03,No
+1,Cristian Cozma,cristiancozma97@gmail.com,Cristian,early_individual,participant,49,,Cristian Cozma,l,0,,,,,2026-01-19 09:15:22,No
+49,Cristian Marcu,cristi21marcu@gmail.com,Cristian,early_individual,participant,49,,Cristian Marcu,l,0,,Backend Engineer,Voya Travel Technologies SRL,,2026-03-12 05:49:38,No
+71,Cristian Marin,marin.cristi.e@gmail.com,Cristian,early_individual,participant,49,,Cristian Marin,l,0,,"SRE, Platform Engineer",Adobe,,2026-03-14 12:31:52,No
+285,Cristian Selaru,cristi@optimuscloud.tech,Cristian,standard_individual,participant,99,,Cristian Petre Moldovan,l,0,,Cloud Engineer,Optimus Cloud,,2026-04-30 09:15:41,No
+223,Cristian Selaru,cristi@optimuscloud.tech,Cristian,standard_corporate,participant,0,WBFIKA26,Cristian Selaru,l,0,,Cloud & Security Consultant,Optimus Cloud SRL,,2026-04-16 08:41:35,No
+2,Cristian Vlad,vladcristi2009@yahoo.com,Cristian,early_individual,participant,49,,Cristian Vlad,l,0,,,,,2026-01-19 09:42:00,No
+197,Cristina Bocan,cristina.bocan44@gmail.com,Cristina,standard_individual,participant,0,SPKI26,Cristina,l,0,,Data Engineer,Endava,,2026-04-09 14:33:55,No
+171,Cristina Raducanu,cristinaraducanu1856@yahoo.com,Cristina,standard_individual,participant,99,HELLO26,Cristina Raducanu,l,0,,SRE,Systematic,,2026-04-06 10:43:16,No
+415,Cristina-Andreea Mărgheanu,cristina.margheanu@yahoo.com,Cristina-Andreea,late_individual,participant,0,WBADOBE26,Cristina-Andreea Mărgheanu,l,0,,Tech Intern ,Adobe,,2026-05-15 08:19:17,No
+224,Dan Achim,akim.dan@gmail.com,Dan,standard_individual,participant,0,WBFIKA26,Dan Achim,l,0,,Cloud Engineer,Freelancer,,2026-04-16 12:06:29,No
+313,Dan Alexandru Alecusan,daalecusan@gmail.com,Dan,standard_individual,participant,0,SPKI26,Dan Alexandru Alecusan,l,0,,Devops engineer,DXC Romania,,2026-05-03 20:25:21,No
+373,Dan Cocosila,dan.cocosila@ing.com,Dan,late_individual,participant,0,DATAINV-b78aea8f,Dan Cocosila,l,0,,IT Architect,ING Bank,,2026-05-11 13:45:48,No
+455,Daniel Comanescu,Daniel.comanescu14@gmail.com,Daniel,late_individual,participant,0,ORGFRIEND26,Daniel Comanescu,l,0,,software engineer ,_,,2026-05-17 05:40:07,No
+396,Daniel Lupaștean,lupasteandaniell1@gmail.com,Daniel,late_individual,participant,0,BDHM-21bf047b,Daniel Lupastean,l,0,,Software Engineer,Deel,,2026-05-13 09:54:49,No
+267,danvladadrian@yahoo.com,danvladadrian@yahoo.com,danvladadrian@yahoo.com,standard_individual,participant,99,,Vlad Niculescu,l,0,,Software Engineer,ING Hubs,,2026-04-28 14:48:29,No
+19,David Paraschivescu,david.cristian.paraschivescu@gmail.com,David,early_individual,participant,0,KEYNOTE3,David Paraschivescu,l,0,,Sr Cloud Software Engineer,Adobe,,2026-02-18 21:02:56,No
+358,Denisa-Florentina Anghel,dnsanghel@gmail.com,Denisa-Florentina,late_individual,participant,0,LK8S-ee2389e1,Denisa-Florentina Anghel,l,0,,Application Administrator,Certsign,,2026-05-08 11:36:19,No
+404,Diana Stefan,dianas@adobe.com,Diana,late_corporate,participant,239,,Bogdan Curelescu,l,0,,Sr. Cloud Engineer,Adobe Systems Romania SRL,,2026-05-13 13:06:27,No
+403,Diana Stefan,dianas@adobe.com,Diana,late_corporate,participant,239,,Radu Ungureanu,l,0,,CSE Manager,Adobe Systems Romania SRL,,2026-05-13 13:06:27,No
+402,Diana Stefan,dianas@adobe.com,Diana,late_corporate,participant,239,,Bogdan Comardici,l,0,,Cloud Developer,Adobe Systems Romania SRL,,2026-05-13 13:06:27,No
+401,Diana Stefan,dianas@adobe.com,Diana,late_corporate,participant,239,,Cristi Tauber,l,0,,Sr. Cloud Engineer,Adobe Systems Romania SRL,,2026-05-13 13:06:27,No
+375,Diana Zaharia,diana.zaharia@datanets.ro,Diana,late_corporate,participant,0,9DATASFREE-bab7a169,Faruk Hairedin,l,0,,Business Development Director,Datanet Systems,,2026-05-12 06:58:08,No
+38,Dimitriu Andreea-Alexandra,andreealecsandra@gmail.com,Dimitriu,early_individual,participant,49,,Dimitriu Andreea-Alexandra,l,0,,Frontend Engineer,ING Hubs,,2026-03-03 14:07:48,No
+368,Doncea Bogdan,donceabogdan97@gmail.com,Doncea,late_individual,participant,0,DATAINV-c0f3cb6e,Doncea Bogdan,l,0,,Software Engineer,ITA,,2026-05-11 12:29:32,No
+292,Dorin Amihalachioae,dorin.amihalachioae@datanets.ro,Dorin,standard_corporate,participant,0,9DATASFREE-925390f9,Dorin Amihalachioae,l,0,,Consultant,Datanet Systems SRL,,2026-04-30 13:17:08,No
+234,Doru Blânzeanu,doru@dblnz.dev,Doru,standard_individual,participant,0,ROSE-a4867d85,Doru Blânzeanu,l,0,,Software Engineer,Microsoft,,2026-04-21 10:14:24,No
+389,Dragos Ioana,dragosioana20@gmail.com,Dragos,late_individual,participant,119,,Dragos Ioana,l,0,,Software Developer ,STS,,2026-05-12 15:01:11,No
+377,Duica Marius Gabriel,maduicag@gmail.com,Duica,late_corporate,participant,0,DATAINV-9e6e7179,Duica Marius Gabriel,l,0,,cloud engineer,STS,,2026-05-12 08:46:24,No
+198,Dumitru Pascu,dupascu@amazon.com,Dumitru,standard_individual,participant,0,SPKI26,Dumitru Pascu,l,0,,Sr Solutions Architect,AWS,,2026-04-09 15:08:26,No
+383,Elena Bătrânu,elena.batranu@stsnet.ro,Elena,late_corporate,participant,0,DATAINV-7ddc242d,Elena Bătrânu,l,0,,DevOps Engineer,Serviciul de Telecomunicații Speciale,,2026-05-12 11:15:03,No
+352,Elena-Cezara Surdoiu,cezarasurdoiu@gmail.com,Elena-Cezara,late_individual,participant,119,INGfriends,Elena-Cezara Surdoiu,l,0,,DevOps Engineer,ING Hubs Romania,,2026-05-07 19:02:25,No
+451,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Iolanda Dima,l,0,,Marketing Manager,METAMINDS,,2026-05-16 09:46:41,No
+450,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Bianca Aldoiu ,l,0,,Vendor Manager,METAMINDS,,2026-05-16 09:45:14,No
+447,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Adrian Tudor ,l,0,,Infrastructure Engineer Team Lead,METAMINDS,,2026-05-16 08:47:24,No
+446,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Razvan Valceanu,l,0,,DevOps Engineer,METAMINDS,,2026-05-16 08:45:33,No
+445,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Ovidiu Ghiman,l,0,,CEO,METAMINDS,,2026-05-16 08:43:31,No
+444,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Silviu Lazar,l,0,,Solution Architect,METAMINDS,,2026-05-16 08:41:54,No
+443,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Dennis Cruceru,l,0,,Network System Engineer,METAMINDS,,2026-05-16 08:40:06,No
+442,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Adi Petrache,l,0,,Platform Engineer,METAMINDS,,2026-05-16 08:38:12,No
+441,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Vlad Raucea,l,0,,Cloud Platform Engineer,METAMINDS,,2026-05-16 08:35:47,No
+440,Elif Samedin,elif.samedin@cloudnativeromania.org,Elif,late_corporate,participant,0,10METAFREE,Alina Dragan,l,0,,Software Consultant,Metaminds,,2026-05-16 08:26:16,No
+344,Eric Andrei Sandu,thephantomgm@proton.me,Eric,academic,participant,10,,Eric Andrei Sandu,l,0,,Student,Facultatea de Automatică și Calculatoare @ UPB,,2026-05-06 20:03:39,No
+14,Erjan Gavalji,erjan@anjack.io,Erjan,early_individual,participant,49,,Erjan Gavalji,l,0,,Software and Infra Architect,Anjack Ltd,,2026-02-05 18:41:14,No
+329,Eusebiu Blaj,eblaj@google.com,Eusebiu,late_individual,participant,0,5GCLOUDFREE,Eusebiu Blaj,l,0,,Account Executive,Google Cloud,,2026-05-05 09:35:40,No
+159,Eusebiu Rîmboi,eusebiu.rimboi04@gmail.com,Eusebiu,academic,participant,10,,Rîmboi Eusebiu,l,0,,Software engineer,Adobe Systems,,2026-04-03 07:55:43,No
+41,Evgheni,evgheni.poleacov@gmail.com,Evgheni,early_individual,participant,49,,Vladimir Breantev,l,0,,Platform Engineer ,Web Seven SRL,,2026-03-06 14:37:48,No
+40,Evgheni,evgheni.poleacov@gmail.com,Evgheni,early_individual,participant,49,,Evgheni Poleacov,l,0,,Platform Engineer,Web Seven SRL,,2026-03-06 14:37:48,No
+421,Faheem Iftikhar,faheem.iftikhar@upcloud.com,Faheem,late_corporate,participant,0,1UPCFREE,Faheem Iftikhar,l,0,,Head of Growth Marketing,UpCloud Ltd. ,,2026-05-15 10:26:50,No
+67,Felix Birca,felix.birca@gmail.com,Felix,early_individual,participant,49,,Felix Birca,l,0,,Software Developer,Amdaris,,2026-03-13 14:24:38,No
+258,Flavius Dinu,flaviuscdinu@gmail.com,Flavius,standard_individual,participant,0,SPKI26,Flavius Dinu,l,0,,Developer Relations Manager,Lens,,2026-04-27 20:26:43,No
+23,Florea Gabriel,g.florea2004@gmail.com,Florea,academic,participant,10,,Stan Stefan Sabin,l,0,,Student,"Academia Tehnica Militara ""Ferdinand I""",,2026-02-19 13:44:01,No
+22,Florea Gabriel,g.florea2004@gmail.com,Florea,academic,participant,10,,Florea Cristian Gabriel,l,0,,Student,"Academia Tehnica Militara ""Ferdinand I""",,2026-02-19 13:44:01,No
+72,Florin Dumitrascu,florin.dumitrascu@gmail.com,Florin,early_individual,participant,49,,Florin Dumitrascu,l,0,,Senior Specialist Cloud Engineer ,diconium ,,2026-03-14 21:03:03,No
+337,Florina Eugenia Sirbu,hateganflorina@yahoo.com,Florina,academic,participant,10,,Florina Eugenia Sirbu,l,0,,Data Engineer ,Endava România ,,2026-05-05 15:17:45,No
+70,Francisco Arencibia Quesada,arencibia.francisco@gmail.com,Francisco,academic,participant,10,,Francisco Arencibia Quesada,l,0,,Senior DevOps Engineer,JOTELULU ,,2026-03-14 11:13:49,No
+50,Franck Ratier,franck.ratier@totalenergies.com,Franck,early_corporate,participant,99,,Franck Ratier,l,0,,Cloud Engineer,TotalEnergies Global Services Bucharest,,2026-03-12 14:02:21,No
+155,Gabi Udrescu,gabi+cnd@productowner.ro,Gabi,standard_individual,participant,0,ORGFRIEND26,Gabi Udrescu,l,0,,Freelance Product Owner,ProductOwner.ro,,2026-04-02 08:17:32,No
+177,Gabriel Arcas,gabriel.arcas@rebeldot.com,Gabriel,standard_individual,participant,0,CNCJ-10dac03e-1d96,Gabriel Arcas,l,0,,Head of Cloud & DevOps,RebelDot,,2026-04-06 14:42:35,No
+189,Gabriel Ion,iongabi27@gmail.com,Gabriel,academic,participant,10,,Andrei Musetescu,l,0,,Student,UPB,,2026-04-07 17:36:33,No
+188,Gabriel Ion,iongabi27@gmail.com,Gabriel,academic,participant,10,,Florin Dumitrescu,l,0,,Student,UPB,,2026-04-07 17:36:33,No
+187,Gabriel Ion,iongabi27@gmail.com,Gabriel,academic,participant,10,,Gabriel Ion,l,0,,Student,UPB,,2026-04-07 17:36:33,No
+186,Gabriel Ion,iongabi27@gmail.com,Gabriel,standard_individual,participant,99,HELLO26,Victor Ursianu,l,0,,Liber Profesionist,-,,2026-04-07 17:33:31,No
+185,Gabriel Ion,iongabi27@gmail.com,Gabriel,standard_individual,participant,99,HELLO26,Mihai Cone,l,0,,Liber Profesionist,-,,2026-04-07 17:31:45,No
+184,Gabriel Ion,iongabi27@gmail.com,Gabriel,standard_individual,participant,99,HELLO26,Teodor Tatu,l,0,,Liber Profesionist,-,,2026-04-07 17:28:26,No
+371,George,george.ionita@datanets.ro,George,late_corporate,participant,0,DATAINV-ec099c86,George Ionita,l,0,,Consultant,Datanet Systems SRL,,2026-05-11 13:17:18,No
+276,George Alexandru Tudurean,tudureanalex@yahoo.com,George,standard_individual,participant,0,ORGFRIEND26,Robert Ionut Grigoriu,l,0,,Software Engineer,Roweb,,2026-04-29 18:47:52,No
+275,George Alexandru Tudurean,tudureanalex@yahoo.com,George,standard_individual,participant,0,ORGFRIEND26,Felicia Saghin,l,0,,Network Production Engineer,Meta,,2026-04-29 18:46:14,No
+222,George Preser,g.g_preser@yahoo.com,George,standard_individual,participant,0,KUBECONGIFT26,George Preser,l,0,,DevOps,Metaminds,,2026-04-16 05:55:01,No
+365,George Rizescu,george.rizescu@unicredit.ro,George,late_corporate,participant,0,DATAINV-28535f9a,George Rizescu,l,0,,Head of Infrastructure Operations,UniCredit,,2026-05-11 11:42:09,No
+9,Georgiana Atomei,atomeigeorgiana@yahoo.com,Georgiana,early_individual,participant,0,KEYNOTE1,Georgiana Atomei,l,0,,Cloud Engineer,Deloitte,,2026-02-01 19:01:49,No
+194,Gorea Cristian-Dorel,Cristian.Gorea@hirschmann-automotive.com,Gorea,standard_individual,participant,0,CNDHRSARDF99X,Gorea Cristian-Dorel,l,0,,DevOps Engineer ,Hirschmann Automotive TM SRL,,2026-04-09 05:27:13,No
+200,György Hódi,hodigy@gmail.com,György,standard_individual,participant,0,SPKI26,György Hódi,l,0,,Architect,DT,,2026-04-10 12:19:40,No
+310,Hodolean Aurelian Teofil,teofil.aurelian@gmail.com,Hodolean,standard_individual,participant,0,RAFFLEWINNER,Hodolean Aurelian Teofil,l,0,,DevOps Engineer,Lenovo,,2026-05-03 15:03:55,No
+192,Ilie-Alex Petrica,iliealex54@yahoo.com,Ilie-Alex,standard_individual,participant,0,SPKI26,George Palasanu,l,0,,Software Engineer,Adobe,,2026-04-08 08:30:22,No
+44,Ilie-Alex Petrica,iliealex54@yahoo.com,Ilie-Alex,early_individual,participant,49,,Andreea-Roxana Presura,l,0,,CPM Consultant,Inulta ,,2026-03-10 09:37:03,No
+69,Ioan-Alexandru Gheorghita,office@inthepocket.com,Ioan-Alexandru,early_corporate,participant,99,,Ioan-Alexandru Gheorghita,l,0,,Software Engineer,In The Pocket,,2026-03-13 16:35:48,No
+322,Ion Telescu,iontelescu19@gmail.com,Ion,late_individual,participant,0,CNCJ-be490778-5c22,Ion Telescu,l,0,,Cloud Engineer,Betfair,,2026-05-04 16:01:54,No
+35,Ionut Comsa,ionut.comsa@esolutions.ro,Ionut,early_corporate,participant,99,,Petru Valentin Dugan,l,0,,DevOps Engineer,eSolutions Grup,,2026-02-25 07:23:09,No
+34,Ionut Comsa,ionut.comsa@esolutions.ro,Ionut,early_corporate,participant,99,,Robert Iuhasz,l,0,,DevOps Engineer,eSolutions Grup,,2026-02-25 07:23:09,No
+33,Ionut Comsa,ionut.comsa@esolutions.ro,Ionut,early_corporate,participant,99,,Iuri-Mihai Meresan,l,0,,DevOps Engineer,eSolutions Grup,,2026-02-25 07:23:09,No
+32,Ionut Comsa,ionut.comsa@esolutions.ro,Ionut,early_corporate,participant,99,,George-Marcel Galatanu,l,0,,DevOps Engineer,eSolutions Grup,,2026-02-25 07:23:09,No
+31,Ionut Comsa,ionut.comsa@esolutions.ro,Ionut,early_corporate,participant,99,,Dragos Anghelescu ,l,0,,DevOps Engineer,eSolutions Grup,,2026-02-25 07:23:09,No
+30,Ionut Comsa,ionut.comsa@esolutions.ro,Ionut,early_corporate,participant,99,,Alexandru Goga,l,0,,DevOps Engineer,eSolutions Grup,,2026-02-25 07:23:09,No
+411,Ionut Oprea,clickio@gmail.com,Ionut,late_individual,participant,0,ORGFRIEND26,Ionut Oprea,l,0,,Data Engineering Lead,AirDNA,,2026-05-14 09:57:52,No
+327,Iulia Tinca,iulia-elena.tinca@ing.com,Iulia,late_individual,participant,0,WBINGH26,Iulia-Elena Tinca,l,0,,DevOps Engineer,ING Hubs,,2026-05-05 09:09:13,No
+253,Iulia Tuduce,tuduce.iulia@yahoo.com,Iulia,standard_individual,participant,0,Wouter26,Iulia Tuduce,l,0,,Data Engineer,RebelDot,,2026-04-26 15:55:56,No
+54,Iulian Sterian,lica.sterian@gmail.com,Iulian,early_individual,participant,49,,Iulian Sterian,l,0,,Golang Developer,Sedona Digital,,2026-03-12 16:44:38,No
+410,Iulian Taiatu,iuliantaiatu@cloudnativeromania.org,Iulian,late_individual,participant,0,ORGFRIEND26,Adrian Aneci,l,0,,Software Engineer,Adobe,,2026-05-14 08:38:03,No
+328,Julia Nikulina,inikulina@google.com,Julia,late_individual,participant,0,5GCLOUDFREE,Julia Nikulina,l,0,,Startup Account Manager CEE,Google cloud,,2026-05-05 09:31:41,No
+333,Kamila,kamila.cieslicka@xebia.com,Kamila,late_individual,participant,0,2XEBFREE,Kamila Cieślicka,l,0,,IT Recruiter,Xebia,,2026-05-05 12:38:21,No
+424,Karla Pantelimon,kpantelimon@luffu.com,Karla,late_individual,participant,119,,Dragos Niculescu,l,0,,Backend Engineer,Luffu,,2026-05-15 12:29:43,No
+423,Karla Pantelimon,kpantelimon@luffu.com,Karla,late_individual,participant,119,,Karla Pantelimon,l,0,,Cloud Engineer,Luffu,,2026-05-15 12:29:43,No
+335,Kristiyan Stavrev,kristiyan.stavrev@xebia.com,Kristiyan,late_corporate,participant,0,2XEBFREE,Kristiyan Stavrev,l,0,,Talent Acquisition,Xebia,,2026-05-05 12:55:05,No
+289,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,BOGDAN STEFAN ANTOHE,l,0,,Cloud Developer ,Orange Services SRL,,2026-04-30 12:07:40,No
+288,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,CRISTIAN ALEXANDRU MANDA,l,0,,Principal Cloud Developer ,Orange Services SRL,,2026-04-30 12:07:40,No
+241,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,Radu DRAGULIN,l,0,,Technical Architect,Orange Services SRL,,2026-04-23 06:43:28,No
+240,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,Teodor Nicolae AUER,l,0,,Integration Engineer,Orange Services SRL,,2026-04-23 06:43:28,No
+230,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,Maria Bianca TOFAN,l,0,,DevOps Engineer ,Orange Services SRL,,2026-04-21 09:37:06,No
+139,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MALIN BALASEL,l,0,,Business Unit Manager,Orange Services Srl,,2026-03-27 09:46:32,No
+138,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,RADU TUDORANCEA,l,0,,Technical Leader,Orange Services Srl,,2026-03-27 09:37:29,No
+137,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MARIA LINCU,l,0,,DevOps Engineer,Orange Services Srl,,2026-03-27 09:37:29,No
+136,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,ALEXANDRU VINTILA,l,0,,Site Reliability Engineer,Orange Services Srl,,2026-03-27 09:37:29,No
+135,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,RADU PASCU,l,0,,Junior Service Engineer,Orange Services Srl,,2026-03-27 09:37:29,No
+134,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,CRISTIAN BOCAI,l,0,,Service Engineer,Orange Services Srl,,2026-03-27 09:37:29,No
+133,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MARIA CIUCULETE,l,0,,Service Engineer,Orange Services Srl,,2026-03-27 09:37:29,No
+132,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MARIUS STEFANESCU,l,0,,Service Engineer,Orange Services Srl,,2026-03-27 09:37:29,No
+131,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,ANDREI CHIRIAC,l,0,,Service Engineer,Orange Services Srl,,2026-03-27 09:37:29,No
+130,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,BOGDAN VLAD,l,0,,Business Credit & Collection Analyst,Orange Services Srl,,2026-03-27 09:37:29,No
+126,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,OVIDIU POROSANU,l,0,,Technical Leader,Orange Services Srl,,2026-03-26 12:00:36,No
+125,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MIHNEA GHIOCANU,l,0,,Technical Leader,Orange Services Srl,,2026-03-26 12:00:36,No
+124,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,IONUT TRASCA,l,0,,DevOps Engineer,Orange Services Srl,,2026-03-26 12:00:36,No
+123,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MARIUS DINESCU,l,0,,DevOps Engineer,Orange Services Srl,,2026-03-26 12:00:36,No
+122,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,ADRIAN SANDU,l,0,,Service Engineer,Orange Services Srl,,2026-03-26 12:00:36,No
+121,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,FLORIN IERLI,l,0,,Service Engineer,Orange Services Srl,,2026-03-26 12:00:36,No
+120,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,PETRU CATALIN COJOCARIU,l,0,,Service Engineer,Orange Services Srl,,2026-03-26 12:00:36,No
+119,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,ADRIAN NICOLAE OLTEANU,l,0,,Senior Service Engineer,Orange Services Srl,,2026-03-26 12:00:36,No
+118,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,STEFAN DRAGOS STROE,l,0,,Technical Leader,Orange Services Srl,,2026-03-26 12:00:36,No
+117,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,EUGEN IANCU,l,0,,Technical Leader,Orange Services Srl,,2026-03-26 11:44:12,No
+116,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,SANDRA AXINTE,l,0,,Service Engineer,Orange Services Srl,,2026-03-26 11:44:12,No
+115,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MARIAN BATICA,l,0,,Senior Service Engineer,Orange Services Srl,,2026-03-26 11:44:12,No
+114,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,DAN DRAGOI,l,0,,Senior Service Engineer,Orange Services Srl,,2026-03-26 11:44:12,No
+113,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,RADU COSTIN,l,0,,Senior Service Engineer,Orange Services Srl,,2026-03-26 11:44:12,No
+112,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MIHAI MINCA,l,0,,DevOps Engineer,Orange Services Srl,,2026-03-26 11:44:12,No
+111,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,IONUT BADEA,l,0,,DevOps Engineer,Orange Services Srl,,2026-03-26 11:44:12,No
+110,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MIHAI DOBRE,l,0,,DevOps Engineer,Orange Services Srl,,2026-03-26 11:44:12,No
+109,LAURA BALABAN,laura.balaban@accenttravel.ro,LAURA,standard_individual,participant,99,,MARIAN PIRVU,l,0,,Technical Architect,Orange Services Srl,,2026-03-26 11:44:12,No
+270,Laurentiu Antonio Barbu ,antoniobarbu12345@gmail.com,Laurentiu,standard_individual,participant,0,ORGFRIEND26,Laurentiu Antonio Barbu,l,0,,QA automation,Rohde & Schwarz Topex,,2026-04-29 10:31:30,No
+380,Lidia-Maria Sbârcea,lidia.sbarcea@stsnet.ro,Lidia-Maria,late_corporate,participant,0,DATAINV-4e7d5049,Lidia-Maria Sbârcea,l,0,,DevOps Engineer,Serviciul de Telecomunicații Speciale,,2026-05-12 09:07:04,No
+280,Lipan Maria,lipanmaria0@gmail.com,Lipan,academic,participant,10,,Stefanel Anghel,l,0,,student,"Academia Tehnica Militara ""Ferdinand I""",,2026-04-30 08:02:56,No
+279,Lipan Maria,lipanmaria0@gmail.com,Lipan,academic,participant,10,,Andra Maria Lipan,l,0,,student,Universitatea Politehnica Bucuresti,,2026-04-30 08:02:56,No
+219,Loghiade Florin,florin@florinloghiade.ro,Loghiade,standard_individual,participant,0,SPKI26,Teodora Onac,l,0,,Executive Manager,Guild Hall,,2026-04-15 11:08:00,No
+305,Lorena Marin,lorena.vasiloaia@gmail.com,Lorena,standard_individual,participant,0,RAFFLEWINNER,Lorena Marin,l,0,,Site Reliability Engineer,Adobe,,2026-05-03 09:03:01,No
+414,Madalina Tirvuloiu,madalina.tirvuloiu@alchemy.com,Madalina,late_corporate,participant,0,2ALCHFREE,Diana Dumitrel,l,0,,International Recruitment Lead,Alchemy Romania,,2026-05-14 13:19:59,No
+412,Madalina Tirvuloiu,madalina.tirvuloiu@alchemy.com,Madalina,late_corporate,participant,0,2ALCHFREE,Catana Andra,l,0,,DevOps Engineer,Alchemy Romania,,2026-05-14 13:04:18,No
+81,Magda,mmagdadragan@gmail.com,Magda,standard_individual,participant,99,,Magda,l,0,,Manager ,Drăgan Maria Magdalena ,,2026-03-19 19:41:03,No
+425,magda mihai,magda.mihai@gmail.com,magda,late_individual,participant,0,ORGFRIEND26,magda mihai,l,0,,solution architect,imec,,2026-05-15 13:01:29,No
+21,Maksym Prasol,maksymprasol+romania@gmail.com,Maksym,early_individual,participant,49,,Maksym Prasoł,l,0,,Platform Product Manager,XD CORP,,2026-02-19 11:13:15,No
+17,Marcin Dufrat,m.dufrat@piwik.pro,Marcin,early_individual,participant,49,,Marcin Dufrat,l,0,,DevOps,Piwik PRO,,2026-02-16 14:55:30,No
+297,MARIA CHIRU ,office.mci@gmail.com,MARIA,standard_corporate,participant,199,,OPREA IONUT ALEXANDRU,l,0,,Technical Team lead,INTER DATA ABS SRL,,2026-04-30 14:31:32,No
+296,MARIA CHIRU ,office.mci@gmail.com,MARIA,standard_corporate,participant,199,,PIRITU MARIUS VALENTIN,l,0,,DevOps Team lead ,INTER DATA ABS SRL,,2026-04-30 14:31:32,No
+295,MARIA CHIRU ,office.mci@gmail.com,MARIA,standard_corporate,participant,199,,CALIN MATEI ADRIAN,l,0,,DevOps engineer,INTER DATA ABS SRL,,2026-04-30 14:31:32,No
+294,MARIA CHIRU ,office.mci@gmail.com,MARIA,standard_corporate,participant,199,,SIMION ALEXANDRU MARIUS,l,0,,DevOps engineer,INTER DATA ABS SRL,,2026-04-30 14:31:32,No
+248,Maria Ciuculan,maria-cristiana.ciuculan@ing.com,Maria,standard_individual,participant,0,WBINGH26,Maria Ciuculan,l,0,,Backend Engineer,ING Hubs Romania,,2026-04-24 12:41:01,No
+339,Maria Jianu,maria.jianu@ing.com,Maria,late_individual,participant,119,,Maria Jianu,l,0,,DevOps Engineer,ING Hubs,,2026-05-06 09:25:45,No
+10,Maria Moalfa ,moalfamaria@yahoo.co.uk,Maria,early_individual,participant,0,KEYNOT32,Naina Pătrașcu ,l,0,,Software Developer ,Keysight Technologies ,,2026-02-02 20:57:30,No
+268,Marian Dima,mariandima90210@gmail.com,Marian,standard_individual,participant,99,,Marian Dima,l,0,,Customer Support Engineer,Grafana Labs,,2026-04-29 08:16:47,No
+351,Mario Constantin,mario_constantin1234@outlook.com,Mario,late_individual,participant,0,SPKI26,Mariana Constantin,l,0,,Project Manager,VOIS,,2026-05-07 17:05:47,No
+454,Maris Loridiana,loridi.maros@gmail.com,Maris,late_individual,participant,0,SPKI26,Maris Loridiana,l,0,,Engineer,Minders,,2026-05-16 18:48:20,No
+20,Mariusz,waligora.mar@gmail.com,Mariusz,early_individual,participant,49,,Mariusz Waligóra,l,0,,DevOps,Piwik PRO,,2026-02-19 08:25:00,No
+152,Medelean Catalin-Alexandru,mede.alexandru99@gmail.com,Medelean,standard_individual,participant,99,1April,Medelean Catalin-Alexandru,l,0,,MLOPS,Raiffeisen Bank Romania,,2026-04-01 17:34:06,No
+143,Mihaela Balan,mihaela.stavar@oracle.com,Mihaela,standard_corporate,participant,199,LIT30,Mihaela Balan,l,0,,CGT Cloud and AI,Oracle Romania,,2026-03-30 11:22:43,No
+336,Mihaela Ursu,mihaela16u@gmail.com,Mihaela,late_individual,participant,0,SPKI26,Mihaela Ursu,l,0,,Cloud Platform Engineer,Vois Romania,,2026-05-05 14:35:25,No
+164,Mihai Brezni,mihaibrezni@gmail.com,Mihai,academic,participant,10,,Mihai Brezniceanu,l,0,,DevOps Engineer,Adobe,,2026-04-04 16:09:57,No
+254,Mihai Grebla,mitzagrebla@gmail.com,Mihai,standard_individual,participant,0,CNCJ-b5afc982-c77b,Mihai Grebla,l,0,,Back-End AI Engineer,Cyberhaven,,2026-04-27 07:56:00,No
+147,Mihai Jiglau,jiglaumihai@gmail.com,Mihai,standard_individual,participant,0,CNBINVITE26,Mihai Jiglau,l,0,,Software Engineer,Cloud Native,,2026-04-01 11:33:24,No
+264,Mihai Prunareanu,mihai.prunareanu@gmail.com,Mihai,standard_corporate,participant,199,Mihaicode,Mihai Prunareanu,l,0,,Chapter Lead,ING Hubs Romania,,2026-04-28 07:59:14,No
+231,Mihai Soare,soaremihai2006@gmail.com,Mihai,academic,participant,10,,Mihai-Alexandru Soare,l,0,,Cloud Enthusiast ,-,,2026-04-21 10:08:03,No
+301,Mihai-Alexandru Mihalcea,mihai-alexandru.mihalcea@alchemy.com,Mihai-Alexandru,standard_individual,participant,0,SPKI26,Mihai-Alexandru Mihalcea,l,0,,DevOps Engineer,Alchemy,,2026-05-01 12:27:03,No
+459,Mihai-Cristian Fagadau,mc.fagadau@thynk.cloud,,,participant,,,Mihai-Cristian Fagadau,,,,,,,,
+384,Mihnea Popescu,mihnea.popescu@yahoo.com,Mihnea,late_individual,participant,0,RAFFLEWINNER,Mihnea Popescu,l,0,,Cloud engineer,Visma Romania,,2026-05-12 12:34:01,No
+315,Mircea Bucuroiu,vbucuroiu@gmail.com,Mircea,late_individual,participant,0,RAFFLEWINNER,Mircea Bucuroiu,l,0,,Senior DevOps Engineer,Adswizz SRL,,2026-05-04 07:13:52,No
+298,Mykola Nikishov,mn@mn.com.ua,Mykola,standard_individual,participant,99,CNB26,Mykola Nikishov ,l,0,,Software engineer ,manandbytes ,,2026-04-30 18:25:48,No
+158,Nanescu Eduard,edwardnanescu@gmail.com,Nanescu,academic,participant,10,,Eduard Nanescu,l,0,,AI Engineer,Adobe,,2026-04-03 07:42:28,No
+51,Neacsu Narcis,neacsu.narcis123@gmail.com,Neacsu,early_individual,participant,49,,Narcis Neacsu,l,0,,DevOps Engineer ,Thales,,2026-03-12 14:07:04,No
+13,Nico7777777,nicola.andrei.g@gmail.com,Nico7777777,academic,participant,10,,Nicola Andrei-George,l,0,,SWE Intern,Google,,2026-02-05 15:20:27,No
+332,Nicolae Ciobanu,ciobanu.nicolae@gmail.com,Nicolae,late_individual,participant,0,5GCLOUDFREE,Nicolae Ciobanu,l,0,,Customer Engineer,Google Cloud,,2026-05-05 12:33:57,No
+215,Nicolae Negrea,nicu.negrea@gmail.com,Nicolae,standard_individual,participant,99,HELLO26,Nicu Negrea,l,0,,SRE,Adobe,,2026-04-14 20:17:02,No
+170,Oana Mihaila,apostol.oana17@gmail.com,Oana,standard_individual,participant,0,ORGFRIEND26,Oana Mihaila,l,0,,DevOps Engineer,Arnia Software ,,2026-04-06 09:47:47,No
+12,octav.p,petreoctaviandaniel@gmail.com,octav.p,early_individual,participant,49,,Octavian Petre,l,0,,DevOps Engineer,EMAG,,2026-02-03 19:32:27,No
+16,Octavian David,contact@devs.ro,Octavian,early_individual,participant,49,,Octavian David,l,0,,Platform Architect,Code11,,2026-02-10 17:13:00,No
+235,octavian.soimu@gmail.com,octavian.soimu@gmail.com,octavian.soimu@gmail.com,standard_individual,participant,0,ORGFRIEND26,Octavian Soimu,l,0,,Cloud Engineer,Endava Romania,,2026-04-21 12:57:15,No
+448,Oleksii Oleksyshyn,o_oleksyshyn@ukr.net,Oleksii,late_individual,participant,119,CNB26,Oleksii Oleksyshyn,l,0,,Cloud engineer,Streamline,,2026-05-16 09:16:22,No
+169,Oprea Cosmin,cosminoprea995@gmail.com,Oprea,standard_individual,participant,0,SPKI26,Oprea Cosmin,l,0,,IT DevOps Manager,Orange,,2026-04-06 09:32:52,No
+340,Oprin Marius,marius@oprin.ro,Oprin,late_individual,participant,0,RAFFLEWINNER,Oprin Marius ,l,0,,Founder ,Cloud Native Solutions,,2026-05-06 12:38:04,No
+416,Ovidiu Albastroiu,albastroiu.ovidiu@gmail.com,Ovidiu,late_individual,participant,119,CNB26,Ovidiu Albastroiu,l,0,,Site Reliability Engineer,Consultant,,2026-05-15 08:21:50,No
+345,Ovidiu Liliac,ovidiu.liliac@datanets.ro,Ovidiu,late_corporate,participant,0,9DATASFREE-f6db413e,Ovidiu Liliac,l,0,,Business Development,Datanet Systems,,2026-05-07 07:03:57,No
+342,Ovidiu Mihalcea,ovidiu.mihalcea@gmail.com,Ovidiu,late_individual,participant,119,HELLO26,Ovidiu Mihalcea,l,0,,SRE,UiPath,,2026-05-06 14:55:31,No
+265,Ovidiu Stroe,training@adswizz.com,Ovidiu,standard_corporate,participant,199,,Ovidiu Stroe,l,0,,Senior Staff Cloud Architect,AdsWizz / SiriusXM,,2026-04-28 08:55:31,No
+52,Pavel Mâțu,pavelmatu16@gmail.com,Pavel,early_individual,participant,49,,Pavel Mâțu,l,0,,DevOps,Endava,,2026-03-12 15:16:42,No
+314,Petcu Alexandru-Gabriel,alexpetcu9899@gmail.com,Petcu,late_individual,participant,0,RAFFLEWINNER,Petcu Alexandru-Gabriel,l,0,,QA Engineer,certSIGN,,2026-05-04 06:16:31,No
+26,Petrescu Cesar,cesar@photonspark.com,Petrescu,academic,participant,10,,Cesar Petrescu,l,0,,Student,POLITEHNICA Bucuresti,,2026-02-22 11:58:19,No
+346,Pisculungeanu Teodor-Ion,tpisculungea@lenovo.com,Pisculungeanu,late_individual,participant,0,RAFFLEWINNER,Pisculungeanu Teodor-Ion,l,0,,DevOps Engineer,Lenovo,,2026-05-07 07:22:10,No
+418,Predescu Marius,mariuspredescu@yahoo.com,Predescu,late_individual,participant,0,ORGFRIEND26,Predescu Marius,l,0,,Senior software engineer,Adobe Romania,,2026-05-15 08:27:26,No
+238,Racec Emil,emil.racec@devmind.ro,Racec,standard_individual,participant,0,ORGFRIEND26,Racec Emil,l,0,,Director,Devmind SRL,,2026-04-22 07:31:25,No
+317,Radu Fugaru,radu.fugaru@datanets.ro,Radu,late_corporate,participant,0,9DATASFREE-cc89e0ee,Radu Fugaru,l,0,,Software Engineer,Datanet Systems,,2026-05-04 11:21:47,No
+232,Radu Nichita,radunichita99@gmail.com,Radu,standard_individual,participant,0,ROSE-f02e64e7,Radu Nichita,l,0,,Software Engineer,Google,,2026-04-21 10:13:48,No
+349,Rares Tudur,rarestudur@gmail.com,Rares,academic,participant,10,,Rares Tudur,l,0,,DevOps Engineer,ING Hubs Romania,,2026-05-07 13:41:42,No
+287,Raul Calugar,raul.calugar@yahoo.ro,Raul,standard_individual,participant,0,CNCJ-58a74f13-5ec7,Calugar Daniel-Raul,l,0,,Full-Stack Developer,.msg Systems Romania,,2026-04-30 10:18:59,No
+220,Razvan Caciula,rcaciula@gmail.com,Razvan,standard_individual,participant,0,BDHM-7527aeee,Razvan Caciula,l,0,,VP of Engineering,Showpad,,2026-04-15 13:45:53,No
+172,razvan_razv100@outlook.com,razvan_razv100@outlook.com,razvan_razv100@outlook.com,standard_individual,participant,99,HELLO26,Dorogan Razvan,l,0,,Site Reliability Engineer,Systematic,,2026-04-06 10:56:32,No
+15,Renata Muresan ,renatamuresan@gmail.com,Renata,early_individual,participant,49,,Renata Muresan ,l,0,,DevOps Engineer ,Accesa IT Systems ,,2026-02-09 11:50:35,No
+427,Robert Andrei,robert.andrew@protonmail.com,Robert,late_individual,participant,119,,Robert Andrei,l,0,,DevOps Engineer,eSolutions,,2026-05-15 13:48:26,No
+55,Robert Szarvas ,robisz98@gmail.com,Robert,early_individual,participant,49,,Robert Szarvas,l,0,,Senior Software Engineer,NI ROMANIA,,2026-03-13 12:08:10,No
+355,Rogojinoiu Bogdan,bogdan.rogojinoiu@adswizz.com,Rogojinoiu,late_corporate,participant,239,,Bogdan Rogojinoiu,l,0,,Senior DevOps Engineer,AdsWizz / SiriusXM,,2026-05-08 10:00:31,No
+392,Rosu Cosmin,rosu_cosmin_2007@yahoo.com,Rosu,late_individual,participant,119,,Rosu Cosmin,l,0,,Software Engineer,STS,,2026-05-13 06:01:47,No
+334,Rotaru Arthur Cristian,rotaru_arthur@yahoo.com,Rotaru,late_individual,participant,0,SPKI26,Rotaru Arthur Cristian,l,0,,Secure by Design Expert,_VOIS,,2026-05-05 12:42:33,No
+256,Roxana Chiriacescu,roxana.chiriacescu@gmail.com,Roxana,standard_individual,participant,99,LIT30,Roxana Chiriacescu,l,0,,Account Cloud Engineer,Oracle,,2026-04-27 13:52:34,No
+356,Roxana Dumitru,roxana.dumitru.amazon@gmail.com,Roxana,late_individual,participant,119,,Roxana Dumitru,l,0,,Customer Service Agent,Wipro,,2026-05-08 10:17:58,No
+399,Roxana Lucanu,roxana.lucanu@cloudhero.io,Roxana,late_corporate,participant,0,7CHEROFREE,Sergiu Paune,l,0,,Account Manager,TD Synnex,,2026-05-13 11:49:40,No
+309,Roxana Lucanu,roxana.lucanu@cloudhero.io,Roxana,standard_corporate,participant,0,7CHEROFREE,Vlad Panainte,l,0,,DevOps Engineer,Cloud Hero,,2026-05-03 14:02:37,No
+293,Roxana Lucanu,roxana.lucanu@cloudhero.io,Roxana,standard_corporate,participant,0,7CHEROFREE,Andrei Muraru,l,0,,Barista,Cloud Hero,,2026-04-30 14:28:12,No
+291,Roxana Lucanu,roxana.lucanu@cloudhero.io,Roxana,standard_corporate,participant,0,7CHEROFREE,Cosmin Andries,l,0,,DevOps Engineer ,Cloud Hero,,2026-04-30 12:39:55,No
+290,Roxana Lucanu,roxana.lucanu@cloudhero.io,Roxana,standard_corporate,participant,0,7CHEROFREE,Andrei Petrescu,l,0,,CTO,Cloud Hero,,2026-04-30 12:37:49,No
+273,Roxana Lucanu,roxana.lucanu@cloudhero.io,Roxana,standard_corporate,participant,0,7CHEROFREE,Ioana Nicolae,l,0,,Account Manager,CloudHero,,2026-04-29 17:04:00,No
+272,Roxana Lucanu,roxana.lucanu@cloudhero.io,Roxana,standard_corporate,participant,0,7CHEROFREE,Andrei Manea,l,0,,CEO,CloudHero,,2026-04-29 17:02:02,No
+330,Scrab Ionut,scra@systematic.com,Scrab,late_individual,participant,0,2SYSTEMFREE,Ionut Scrab,l,0,,SRE,Systematic,,2026-05-05 10:21:49,No
+426,Seila Porumb,seila.porumb@m247.eu,Seila,late_corporate,participant,239,,Seila Porumb,l,0,,Channel Sales Manager,M247 Global,,2026-05-15 13:27:17,No
+391,Sergiu Paune ,gmail@paune.ro,Sergiu,late_individual,participant,119,,Sergiu Paune ,l,0,,Business Development Manager,TD SYNNEX,,2026-05-12 17:17:56,No
+190,Silviu Cioranu,silviu.cioranu@gmail.com,Silviu,standard_individual,participant,0,SPKI26,Silviu Cioranu,l,0,,Senior Principal Site Reliability Engineer,Oracle,,2026-04-07 17:58:25,No
+278,Simona-Mihaela Catanoiu,catanoiusimona@yahoo.com,Simona-Mihaela,academic,participant,10,,Catanoiu Simona-Mihaela,l,0,,-,-,,2026-04-30 07:03:26,No
+374,Sorin Dubencu,sorin.dubencu@gmail.com,Sorin,late_individual,participant,119,CNB26,Sorin Dubencu,l,0,,DevOps Lead,Zenitech,,2026-05-11 22:21:54,No
+323,Sorin-Ioan-Alexandru Birchi,sb.birchi.sorin@gmail.com,Sorin-Ioan-Alexandru,academic,participant,10,,Sorin-Ioan-Alexandru Birchi,l,0,,,,,2026-05-04 17:34:37,No
+367,Stanescu Ionut,ionuts@dcti.ro,Stanescu,late_individual,participant,0,DATAINV-af525d31,Stanescu Ionut,l,0,,Software Engineer,ITA,,2026-05-11 12:26:58,No
+341,Stanoi Radu-Gabriel,rstanoic@yahoo.com,Stanoi,academic,participant,10,,Stanoi Radu-Gabriel,l,0,,Student,University Politehnica of Bucharest,,2026-05-06 13:07:25,No
+369,Stefan Florin,stefan.florin@dcti.ro,Stefan,late_individual,participant,0,DATAINV-b32dca77,Stefan Florin,l,0,,Software Engineer,ITA,,2026-05-11 12:31:22,No
+202,Stefan Lucian Bucur,slbucur@gmail.com,Stefan,standard_individual,participant,0,SPKI26,Stefan Lucian Bucur ,l,0,,Senior Engineer,Crowdstrike,,2026-04-13 07:19:16,No
+405,Stefan Nedelcu,nedsteven4712@gmail.com,Stefan,late_individual,participant,0,SPKI26,Stefan Nedelcu,l,0,,-,-,,2026-05-13 13:45:39,No
+213,Stefan S.,serbanstefan23@gmail.com,Stefan,standard_individual,participant,99,HELLO26,Stefan S.,l,0,,SRE,Adobe,,2026-04-14 16:38:13,No
+7,Stefanescu Alexandru-Mihai,stefanescu.alexandrum@gmail.com,Stefanescu,early_individual,participant,49,,Stefanescu Alexandru-Mihai,l,0,,DevOps Engineer,eMAG,,2026-01-29 09:14:43,No
+388,Sufer Florin,florin.sufer@zitec.com,Sufer,late_individual,participant,119,,Theo Stroescu,l,0,,Senior DevOps Engineer,ZITEC,,2026-05-12 14:49:21,No
+387,Sufer Florin,florin.sufer@zitec.com,Sufer,late_individual,participant,119,,Cristian Glavan,l,0,,Engineering Manager,ZITEC ,,2026-05-12 14:49:21,No
+128,Tal Nordan,tal.nordan@mixinware.com,Tal,standard_individual,participant,99,KUBECON26,Tal Nordan,l,0,,Owner,Mixinware SRL,,2026-03-27 05:33:47,No
+203,Tamas Gajdo,tamas@stanleybet.ro,Tamas,standard_corporate,participant,199,HELLO26,Tamás Gajdó,l,0,,CTO,Westgate Romania SRL,,2026-04-13 11:50:41,No
+263,Tania Godeanu,godeanutania@gmail.com,Tania,standard_individual,participant,0,WBADOREME26,Tania Godeanu,l,0,,Platform Engineer,AdoreMe,,2026-04-28 07:41:43,No
+28,Tătar Ioan Dan,tionu@yahoo.com,Tătar,academic,participant,10,,Tătar Ioan Dan,l,0,,Student,Academia Tehnică Militară „Ferdinand I”,,2026-02-24 08:27:19,No
+5,Teodor Birca,bircateodor@gmail.com,Teodor,early_corporate,participant,99,,Teodor Birca,l,0,,Devops Engineer,BIT Software Consulting Limited,,2026-01-20 10:22:15,No
+376,Teodor Cristescu,teodor.cristescu@stsnet.ro,Teodor,late_corporate,participant,0,DATAINV-32b20566,Teodor Cristescu,l,0,,Cloud Engineer,STS,,2026-05-12 08:44:07,No
+458,Teodor Negru,teodor.negru85@gmail.com,,,participant,,,Teodor Negru,,,,,,,,
+96,Teodor Tudor,teodor.tudor@lifeincloud.com,Teodor,standard_corporate,participant,0,WBLIC26,Teodor Tudor,l,0,,Chief Customer Manager,LIFEINCLOUD,,2026-03-23 14:43:06,No
+261,Teodora ,teodora.vaman@gmail.com,Teodora,standard_individual,participant,0,ORGFRIEND26,Teodora Niculescu-Vaman ,l,0,,Software Engineer ,Microsoft ,,2026-04-28 06:20:48,No
+8,Teodora Preoteasa,teodoramihaela11@gmail.com,Teodora,early_individual,participant,0,LKGIVEAWAY01,Mihaela-Teodora Preoteasa,l,0,,Technical Engineer ,,,2026-01-30 22:35:26,No
+408,Tudor Ionut Elian,ionuteliantudor@gmail.com,Tudor,late_individual,participant,119,CNB26,Ionuț Elian Tudor,l,0,,Senior Cloud Engineer ,Deloitte ,,2026-05-13 16:13:21,No
+227,Tudor Pricop Ionut Alexandru ,ionutp626@gmail.com,Tudor,academic,participant,10,,Tudor Pricop Ionut Alexandru ,l,0,,Student ,Facultatea de Electronica Telecomunicații si Tehnologia Informației ,,2026-04-20 12:25:00,No
+419,Tudor Samoilescu,t.samoilescu12@gmail.com,Tudor,late_individual,participant,0,SPKI26,Tudor Samoilescu,l,0,,DevOps Engineer,Alchemy,,2026-05-15 10:10:57,No
+156,tudor.cretu@me.com,tudor.cretu@me.com,tudor.cretu@me.com,standard_individual,participant,0,PM26-b7383391-ad29,Tudor Cretu,l,0,,Product Manager,tudorcretu.ro,,2026-04-02 12:52:50,No
+208,Valentin Deleanu,valentin.deleanu@gmail.com,Valentin,standard_individual,participant,0,CNTM-1b8b3f93-2848,Valentin Deleanu,l,0,,Project Manager,Cloudbase Solutions,,2026-04-14 09:11:20,No
+452,Valentin Drugă ,druga.ionut@yahoo.com,Valentin,late_individual,participant,0,ORGFRIEND26,Valentin  Drugă ,l,0,,Senior Technical Analyst,Oracle,,2026-05-16 12:11:19,No
+101,Valentin Dumitrescu,valentin.dumitrescu@fintechos.com,Valentin,standard_individual,participant,99,LIT30,Valentin Dumitrescu,l,0,,Cloud Manager,FintechOS SRL,,2026-03-24 07:14:58,No
+100,Valentin Dumitrescu,valentin.dumitrescu@fintechos.com,Valentin,standard_individual,participant,99,LIT30,Eduard Racoare,l,0,,Cloud Engineer,FintechOS SRL,,2026-03-24 07:14:58,No
+99,Valentin Dumitrescu,valentin.dumitrescu@fintechos.com,Valentin,standard_individual,participant,99,LIT30,Sandrino Perchiata,l,0,,Cloud Engineer,FintechOS SRL,,2026-03-24 07:14:58,No
+98,Valentin Dumitrescu,valentin.dumitrescu@fintechos.com,Valentin,standard_individual,participant,99,LIT30,Manuel Bajescu,l,0,,Cloud Manager,FintechOS SRL,,2026-03-24 07:14:58,No
+6,Valentin Pletea,vali.pletea@gmail.com,Valentin,early_individual,participant,49,,Valentin Pletea,l,0,,Tech  Lead,Thales,,2026-01-21 12:14:09,No
+66,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Radu Popovici,l,0,,Head of Engineering,Pentest-Tools.com,,2026-03-13 13:11:22,No
+65,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Filip Dedeu,l,0,,Software Engineer,Pentest-Tools.com,,2026-03-13 13:11:22,No
+64,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Silviu Strimbeanu,l,0,,Software Engineer,Pentest-Tools.com,,2026-03-13 12:21:44,No
+63,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Horia Stoenescu,l,0,,Engineering Manager,Pentest-Tools.com,,2026-03-13 12:21:44,No
+62,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Mihnea Bulearca,l,0,,Software Engineer,Pentest-Tools.com,,2026-03-13 12:21:44,No
+61,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Ioana Stancioiu,l,0,,Software Engineer,Pentest-Tools.com,,2026-03-13 12:21:44,No
+60,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Daniela Cosmin,l,0,,Software Engineer,Pentest-Tools.com,,2026-03-13 12:21:44,No
+59,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Vlad Teodor,l,0,,Software Engineer,Pentest-Tools.com,,2026-03-13 12:21:44,No
+58,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Toma Nadu,l,0,,Software Engineer,Pentest-Tools.com,,2026-03-13 12:21:44,No
+57,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Stefan Bratescu,l,0,,Engineering Manager,Pentest-Tools.com,,2026-03-13 12:21:44,No
+56,Valerica Dragomir,invoicing@pentest-tools.com,Valerica,early_corporate,participant,99,,Mircea Motiu ,l,0,,SecOps Engineer,Pentest-Tools.com,,2026-03-13 12:21:44,No
+11,Vasilache George-Florin,vasilachegeorge05@gmail.com,Vasilache,early_individual,participant,0,INGIVEAWAY01,Vasilache George-Florin,l,0,,DevOps Engineer,Endava,,2026-02-03 10:41:06,No
+29,Velicu Simon-Călin,velicusimon@gmail.com,Velicu,academic,participant,10,,Simon-Călin Velicu,l,0,,Infrastructure Software Engineer,Adobe,,2026-02-24 23:32:33,No
+407,Viorel Burlacu,burlacuv@yahoo.com,Viorel,late_individual,participant,0,SPKI26,Burlacu Viorel ,l,0,,Cloud Engineer ,Ericsson,,2026-05-13 15:42:53,No
+174,Viorel Sima,viorel28@yahoo.com,Viorel,standard_individual,participant,0,SPKI26,Viorel Gabriel Sima,l,0,,Senior Application Developer,Oracle,,2026-04-06 11:32:05,No
+354,Virgil Cismarescu,virgil.cismarescu@unicredit.ro,Virgil,late_corporate,participant,0,9DATASFREE-27bace3a,Virgil Cismarescu,l,0,,Coordinator Infrastructure Operations,Unicredit Bank SA,,2026-05-08 09:41:40,No
+247,Vlad Catanoiu,catanoiu.vlad@gmail.com,Vlad,standard_corporate,participant,0,2STRIPEFREE,Vlad Catanoiu,l,0,,Software Engineer,Stripe,,2026-04-24 11:26:25,No
+78,Vlad Costache,vlad.costache98@gmail.com,Vlad,standard_individual,participant,99,FINTECHOS-CND26-35N6KB8,Sergiu Badicu,l,0,,CI/CD Engineer ,FintechOS,,2026-03-18 13:31:05,No
+77,Vlad Costache,vlad.costache98@gmail.com,Vlad,standard_individual,participant,99,FINTECHOS-CND26-35N6KB8,Robert Iordache,l,0,,CI/CD Engineer,FintechOS,,2026-03-18 13:31:05,No
+76,Vlad Costache,vlad.costache98@gmail.com,Vlad,standard_individual,participant,99,FINTECHOS-CND26-35N6KB8,Alexandru Mihaila,l,0,,CI/CD Engineer,FintechOS,,2026-03-18 13:31:05,No
+75,Vlad Costache,vlad.costache98@gmail.com,Vlad,standard_individual,participant,99,FINTECHOS-CND26-35N6KB8,Vlad Costache,l,0,,DevOps Manager,FintechOS,,2026-03-18 13:31:05,No
+74,Vlad Voinea,vlad.voinea@uipath.com,Vlad,standard_corporate,participant,199,,Vlad Voinea,l,0,,Cloud Engineer,UiPath,,2026-03-18 11:53:35,No
+277,Voicu Emil Stefan,emilstefanvoicu@gmail.com,Voicu,standard_individual,participant,0,ORGFRIEND26,Voicu Emil Stefan,l,0,,Frontend Developer,-,,2026-04-29 20:55:00,No
+456,Wojciech Chojnowski,chojnowski.wojciech@gmail.com,Wojciech,late_individual,participant,119,,Wojciech Chojnowski,l,0,,Senior Platform Engeener,WojtOS,,2026-05-17 08:12:25,No
+36,Zsolt Balo-Fabian,balozsoltmfd@yahoo.de,Zsolt,early_corporate,participant,99,,Zsolt Balo-Fabian,l,0,,DevOps Engineer,msg systems Romania,,2026-02-25 15:14:36,No
